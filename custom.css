@@ -1,0 +1,21 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.hero-section {
+  background: url('img/feature1.jpg') center/cover no-repeat;
+}
+
+h1, h2, h3 {
+  color: #333;
+}
+
+.btn-primary {
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  border: none;
+}
+
+.carousel img {
+  height: 500px;
+  object-fit: cover;
+}
